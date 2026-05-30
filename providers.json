@@ -1,0 +1,41 @@
+[
+  {
+    "name": "GoogleMain",
+    "type": "Google CSE",
+    "base_url": "https://www.googleapis.com/customsearch/v1",
+    "api_key": "",
+    "engine_id": "",
+    "enabled": true,
+    "query_param": "q",
+    "key_param": "key",
+    "engine_param": "cx",
+    "results_param": "num",
+    "results_limit": 10
+  },
+  {
+    "name": "SerpApiMain",
+    "type": "SerpApi",
+    "base_url": "https://serpapi.com/search.json",
+    "api_key": "",
+    "engine_id": "google",
+    "enabled": false,
+    "query_param": "q",
+    "key_param": "api_key",
+    "engine_param": "engine",
+    "results_param": "num",
+    "results_limit": 10
+  },
+  {
+    "name": "BraveMain",
+    "type": "Brave Search",
+    "base_url": "https://api.search.brave.com/res/v1/web/search",
+    "api_key": "",
+    "engine_id": "",
+    "enabled": false,
+    "query_param": "q",
+    "key_param": "api_key",
+    "engine_param": "",
+    "results_param": "count",
+    "results_limit": 10
+  }
+]

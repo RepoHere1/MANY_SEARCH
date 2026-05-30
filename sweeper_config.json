@@ -1,0 +1,41 @@
+{
+  "enabled": true,
+  "poll_seconds": 300,
+  "max_results_per_cycle": 2500,
+  "output_folder": "C:\\Users\\Taylor\\Searches\\MANY_SEARCH\\sweeper_results",
+  "queries": [],
+  "search_modes": {
+    "literal_substring": true,
+    "exact_word": false,
+    "exact_phrase": false,
+    "regular_expression": false,
+    "length_constrained_regex": false,
+    "prefix_match": false,
+    "suffix_match": false,
+    "wildcard_search": false,
+    "case_insensitive": true,
+    "allow_multiline_dotall": false,
+    "whole_field_only": false
+  },
+  "encoding_filters": {
+    "binary": false,
+    "octal": false,
+    "decimal": false,
+    "hex": true,
+    "base32": false,
+    "base36": false,
+    "base58": true,
+    "base64": false,
+    "base85": false
+  },
+  "exact_length": 32,
+  "min_length": 32,
+  "max_length": 32,
+  "allow_spaces": false,
+  "allow_punctuation": true,
+  "allow_newlines": true,
+  "case_insensitive": true,
+  "whole_field_only": true,
+  "regex_patterns": [],
+  "source_urls": []
+}
