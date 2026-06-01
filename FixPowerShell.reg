@@ -1,0 +1,4 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\*\shell\RunInPowerShell\command]
+@="powershell.exe -NoExit -ExecutionPolicy Bypass -Command \"Start-Process -FilePath '%1' -PassThru\""

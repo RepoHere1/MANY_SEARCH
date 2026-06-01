@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\Python.File\shell\RunInPowerShell]
+@="Run in PowerShell"
+"Icon"="powershell.exe"
+
+[HKEY_CLASSES_ROOT\Python.File\shell\RunInPowerShell\command]
+@="powershell.exe -NoExit -ExecutionPolicy Bypass -Command \"python '%1'\""
+
+[HKEY_CLASSES_ROOT\Python.NoConsoleFile\shell\RunInPowerShell]
+@="Run in PowerShell"
+"Icon"="powershell.exe"
+
+[HKEY_CLASSES_ROOT\Python.NoConsoleFile\shell\RunInPowerShell\command]
+@="powershell.exe -NoExit -ExecutionPolicy Bypass -Command \"python '%1'\""
